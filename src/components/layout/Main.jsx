@@ -3,7 +3,7 @@ import { Movies } from "../Movies";
 import { Search } from "../Search";
 import { Preloader } from "../Preloader";
 
-const API_KEY = process.env.REACT_APP_API_KEY;
+const API_KEY = import.meta.env.REACT_APP_API_KEY;
 
 class Main extends React.Component {
   state = {
